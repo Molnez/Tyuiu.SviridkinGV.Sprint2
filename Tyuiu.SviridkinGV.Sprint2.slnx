@@ -1,7 +1,7 @@
 <Solution>
   <Folder Name="/Task0/">
-    <Project Path="Tyuiu.SviridkinGV.Sprint2.Task0.V0.Lib/Tyuiu.SviridkinGV.Sprint2.Task0.V0.Lib.csproj" />
-    <Project Path="Tyuiu.SviridkinGV.Sprint2.Task0.V0.Test/Tyuiu.SviridkinGV.Sprint2.Task0.V0.Test.csproj" />
-    <Project Path="Tyuiu.SviridkinGV.Sprint2.Task0.V0/Tyuiu.SviridkinGV.Sprint2.Task0.V0.csproj" />
+    <Project Path="Tyuiu.SviridkinGV.Sprint2.Task0.V9.Lib/Tyuiu.SviridkinGV.Sprint2.Task0.V9.Lib.csproj" Id="4c73b782-bc14-48a7-9ae1-06250e879c8b" />
+    <Project Path="Tyuiu.SviridkinGV.Sprint2.Task0.V9.Test/Tyuiu.SviridkinGV.Sprint2.Task0.V9.Test.csproj" Id="20e06764-5e1c-43fe-a244-3590f7a31724" />
+    <Project Path="Tyuiu.SviridkinGV.Sprint2.Task0.V9/Tyuiu.SviridkinGV.Sprint2.Task0.V9.csproj" Id="227347a5-e3f2-47d7-8c23-f3f27110d80c" />
   </Folder>
 </Solution>
